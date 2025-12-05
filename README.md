@@ -8,7 +8,7 @@ I'm a third-year student majoring in Economics and International Development at 
 - Big fan of K-pop and music in general (K-pop, US-UK  some anime OP/ED)
 - Watching anime
 - An Esports fan — especially supporting T1
-  *(purely a “visual fan” since I don’t play the game, but I do understand some basic terms - no judging)*
+  *(purely a “visual fan” since I don’t play the game, but I do understand some basic terms - please don’t judge!)*
 - Love reading thriller and horror novels 
 # Contact
 - Email: k61.2214420006@ftu.edu.vn
